@@ -1,4 +1,4 @@
-# Online Csharp ile Nesne Yonelimli Programlama Kursu 11 Ocak 2027
+# Online Csharp ile Nesne Yonelimli Programlama - Yapay Zeka Destekli Kursu 11 Ocak 2027
 
 
 + Kurs [`C ve Sistem Programcıları Derneği`](http://www.csystem.org/) tarafından __"Sistem Bilgisayar"__ iş birliği ile düzenlenmektedir.

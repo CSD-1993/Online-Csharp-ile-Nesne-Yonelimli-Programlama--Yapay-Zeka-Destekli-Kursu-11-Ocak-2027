@@ -97,7 +97,7 @@ Eğitim, danışmanlık ve/veya proje geliştirdiği kurumlar arasında aşağı
 + Kursumuzun toplam ücreti __KDV dahil 36.000 TL__'dir (Peşin ödemede __31.000 TL__’dir). Öğrenciler için kurs ücreti(öğrencilik durumunu belgelemeleri kaydıyla) __KDV dahil 31.000 TL__'dir (Peşin ödemede __27.000 TL__ ’dir). Kurs ücreti peşin ya da __3 taksit__ olarak ödenebilir
 
 ## Sık Sorulan Sorular
-+ __C# ile Nesne Yönelimli Programalama Kursu__ hakkında sormak istediğiniz soruların bir kısmının yanıtlarını [__sık sorulan sorular__](https://github.com/CSD-1993/Online-Csharp-ile-Nesne-Yonelimli-Programlama-Kursu-11-Mayis-2026/blob/main/sss.md) sayfasında bulabilirsiniz. Burada yanıtını bulamadığınız sorular için doğrudan __[_Aykut TAŞDELEN_ ile iletişime geçebilir](https://www.linkedin.com/in/aykuttasdelen/)__ ya da bir __[e-posta mesajı gönderebilirsiniz](mailto:aykuttasdelen@csystem.org)__
++ __C# ile Nesne Yönelimli Programalama - Yapay Zeka Destekli Kursu__ hakkında sormak istediğiniz soruların bir kısmının yanıtlarını [__sık sorulan sorular__](https://github.com/CSD-1993/Online-Csharp-ile-Nesne-Yonelimli-Programlama-Kursu-11-Mayis-2026/blob/main/sss.md) sayfasında bulabilirsiniz. Burada yanıtını bulamadığınız sorular için doğrudan __[_Aykut TAŞDELEN_ ile iletişime geçebilir](https://www.linkedin.com/in/aykuttasdelen/)__ ya da bir __[e-posta mesajı gönderebilirsiniz](mailto:aykuttasdelen@csystem.org)__
 
 ## Eğitim Programına Kayıt
 + [Kursumuza ön kayıt yaptırmak için bu bağlantıyı kullanabilirsiniz.](https://us06web.zoom.us/meeting/register/LFehHDINS9uncT7jU2PCsg#/registration)

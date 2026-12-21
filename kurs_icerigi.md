@@ -1,4 +1,4 @@
-# C# ile Nesne Yönelimli Programlama (180 Saat)
+# C# ile Nesne Yönelimli Programlama - Yapay Zeka Destekli (180 Saat)
 
 ## Temel kavramlar
 + .NET ortamına ilişkin temel kavramlar (JIT, MSIL, CLR, CTS, CLS...)
